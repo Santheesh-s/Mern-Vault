@@ -1,0 +1,49 @@
+{
+  "name": "mern-vault",
+  "version": "1.0.0",
+  "description": "Production-ready, interactive CLI scaffolding utility for hardened MERN stack projects. Generates a complete frontend (Vite + React + Tailwind CSS) and backend (Express + MongoDB) workspace with enterprise security baked in.",
+  "type": "module",
+  "main": "./bin/index.js",
+  "bin": {
+    "mern-vault": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node bin/index.js",
+    "test": "node bin/index.js test-project"
+  },
+  "keywords": [
+    "mern",
+    "scaffold",
+    "cli",
+    "react",
+    "express",
+    "mongodb",
+    "vite",
+    "tailwindcss",
+    "boilerplate",
+    "generator",
+    "fullstack",
+    "starter",
+    "template"
+  ],
+  "author": "santheesh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.3.7",
+    "ora": "^8.1.1",
+    "picocolors": "^1.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/santheesh/mern-vault"
+  },
+  "homepage": "https://github.com/santheesh/mern-vault#readme",
+  "bugs": {
+    "url": "https://github.com/santheesh/mern-vault/issues"
+  }
+}
